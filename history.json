@@ -2286,5 +2286,31 @@
     ],
     "best_score": 2.1,
     "alert_sent": true
+  },
+  {
+    "date": "2026-11-26",
+    "day_he": "חמישי",
+    "spots": [
+      {
+        "name": "דרומי",
+        "height": 1.02,
+        "period": 7.15,
+        "wind_label": "גלאסי 🪟",
+        "tide_label": null,
+        "score": 5.6,
+        "hour": 6
+      },
+      {
+        "name": "תל ברוך",
+        "height": 1.02,
+        "period": 7.15,
+        "wind_label": "גלאסי 🪟",
+        "tide_label": null,
+        "score": 5.6,
+        "hour": 6
+      }
+    ],
+    "best_score": 5.6,
+    "alert_sent": true
   }
 ]
