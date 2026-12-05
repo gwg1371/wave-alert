@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-05-08",
-    "day_he": "שישי",
-    "spots": [
-      {
-        "name": "דרומי",
-        "height": 0.72,
-        "period": 4.35,
-        "wind_label": "גלאסי 🪟",
-        "tide_label": null,
-        "score": 2.3,
-        "hour": 6
-      },
-      {
-        "name": "תל ברוך",
-        "height": 0.72,
-        "period": 4.35,
-        "wind_label": "גלאסי 🪟",
-        "tide_label": null,
-        "score": 2.3,
-        "hour": 6
-      }
-    ],
-    "best_score": 2.3,
-    "alert_sent": false
-  },
-  {
     "date": "2026-05-09",
     "day_he": "שבת",
     "spots": [
@@ -2337,6 +2311,32 @@
       }
     ],
     "best_score": 8.1,
+    "alert_sent": true
+  },
+  {
+    "date": "2026-12-05",
+    "day_he": "שבת",
+    "spots": [
+      {
+        "name": "דרומי",
+        "height": 1.52,
+        "period": 6.25,
+        "wind_label": "קרוס 🟡",
+        "tide_label": null,
+        "score": 6.8,
+        "hour": 6
+      },
+      {
+        "name": "תל ברוך",
+        "height": 1.52,
+        "period": 6.25,
+        "wind_label": "גלאסי 🪟",
+        "tide_label": null,
+        "score": 7.5,
+        "hour": 6
+      }
+    ],
+    "best_score": 7.5,
     "alert_sent": true
   }
 ]
